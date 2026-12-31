@@ -10,6 +10,7 @@ export default function robots(): MetadataRoute.Robots {
         "SemrushBot",
         "BacklinksExtendedBot",
         "Amazonbot",
+        "ExaSearchBot",
       ],
       crawlDelay: 86400,
       disallow: ["/"],
